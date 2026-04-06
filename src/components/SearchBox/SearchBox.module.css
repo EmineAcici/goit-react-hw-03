@@ -1,0 +1,7 @@
+.searchLabel{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    align-items: flex-start;
+    padding: 20px;
+}

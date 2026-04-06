@@ -1,0 +1,29 @@
+.contactForm{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--text-h);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+    align-items: center;
+    margin: 20px;
+}
+
+.formField{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.inputs{
+    width: 250px;
+}
+
+.errorMesage{
+    color: red;
+}
+.contactAddBtn{
+    width: 120px;
+    height: 30px;
+}

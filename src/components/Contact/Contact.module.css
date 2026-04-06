@@ -1,0 +1,26 @@
+.contact{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid var(--text-h);
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+}
+
+.contactInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.contactName, .contactNumber{
+    display: flex;
+    gap: 10px;
+}
+
+.contactBtn{
+    width: 60px;
+    height: 30px;
+}
